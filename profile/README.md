@@ -27,6 +27,7 @@
 | [`vendor_jikka`](https://github.com/jikka-os/vendor_jikka) | JikkaOS overlays, boot animation, PikaOS wallpapers, and bundled apps |
 | [`vendor_rr`](https://github.com/jikka-os/vendor_rr) | Resurrected Remix vendor fork with JikkaOS branding |
 | [`android_device_realme_samurai`](https://github.com/jikka-os/android_device_realme_samurai) | Realme X2 Pro (`RMX1931` / `samurai`) device tree |
+| [`android_kernel_realme_sm8150_qpr2`](https://github.com/jikka-os/android_kernel_realme_sm8150_qpr2) | Realme X2 Pro (`sm8150`) 4.14.357-openela kernel with Android 17 Clang 22 fixes |
 | [`android_packages_apps_RealmeParts`](https://github.com/jikka-os/android_packages_apps_RealmeParts) | Realme device settings |
 | [`vendor_lunaris_dolby`](https://github.com/jikka-os/vendor_lunaris_dolby) | Dolby Atmos prebuilts (with fixed `odm/lib64` path) |
 
@@ -47,6 +48,9 @@ repo sync -c -j8 --force-sync --no-clone-bundle --no-tags --optimized-fetch --pr
 
 # Fetch BSG GCam APK (excluded from git due to 100 MB limit)
 ./vendor/jikka/apps/fetch_gcam.sh
+
+# Unpack PrebuiltGmsCoreVic.apk from EROFS APEX (for Linux 4.14 kernels)
+./vendor/jikka/gms/extract_gmscore.sh
 
 # Build
 source build/envsetup.sh
