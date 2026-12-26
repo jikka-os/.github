@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="50%" r="60%">
+      <stop offset="0%" stop-color="#E02437" stop-opacity="0.22"/>
+      <stop offset="65%" stop-color="#0A0A0C" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#050507" stop-opacity="1"/>
+    </radialGradient>
+    <linearGradient id="redline" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E02437" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#E02437" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#E02437" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" rx="18" fill="url(#glow)"/>
+  <rect x="1.5" y="1.5" width="1197" height="317" rx="17" fill="none" stroke="#E02437" stroke-opacity="0.35" stroke-width="2"/>
+  <circle cx="190" cy="160" r="78" fill="none" stroke="#E02437" stroke-width="4" stroke-opacity="0.4"/>
+  <circle cx="190" cy="160" r="64" fill="none" stroke="#E02437" stroke-width="4"/>
+  <text x="190" y="190" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="88" font-weight="800" fill="#F5F5F8">J</text>
+  <text x="315" y="150" font-family="DejaVu Sans, Arial, sans-serif" font-size="76" font-weight="800" letter-spacing="6" fill="#F5F5F8">JIKKA<tspan fill="#E02437">OS</tspan></text>
+  <rect x="315" y="170" width="520" height="4" fill="url(#redline)"/>
+  <text x="315" y="210" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="2" fill="#D4D4DC">ANDROID 17  ·  RESURRECTED REMIX 17.0  ·  RED &amp; BLACK AMOLED</text>
+  <text x="315" y="246" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#8C8C99">PikaOS Wallpapers · Lean GMS · BSG GCam · Private Release Keys</text>
+</svg>
